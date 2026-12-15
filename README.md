@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
-![Statut](https://img.shields.io/badge/statut-E1%20collecte-blue)
+![Statut](https://img.shields.io/badge/statut-collecte%20C1--C3-blue)
 
 Projet chef-d'œuvre — formation en intelligence artificielle (Simplon, RNCP 37827).
 
@@ -136,13 +136,15 @@ Les fichiers INSEE et BDNB se téléchargent manuellement (liens dans [Sources](
 
 ## Feuille de route
 
-| Jalon | Contenu | Période |
-|---|---|---|
-| E1 — Collecte | 5 sources, nettoyage, jointures | janvier – février 2027 |
-| C4-C5 — Stockage et API | modèle Merise, PostgreSQL, FastAPI + OAuth2 | février 2027 |
-| C6-C8 — Service d'IA | intégration d'un LLM (explication de l'étiquette, travaux prioritaires) | février 2027 |
-| E3 — Modèle | entraînement France entière (PySpark), suivi, API de prédiction | mars 2027 |
-| E4 — Application | application Django | mars – avril 2027 |
+| Compétences | Étape | Contenu | Période |
+|---|---|---|---|
+| C1 – C3 | Collecte | 5 sources, nettoyage, jointures | déc. 2026 – fév. 2027 |
+| C4 – C5 | Stockage et API | modèle Merise, PostgreSQL, FastAPI + OAuth2 | février 2027 |
+| C6 – C8 | Service d'IA | intégration d'un LLM (explication de l'étiquette, travaux prioritaires) | février 2027 |
+| C9 – C13 | Modèle | entraînement France entière (PySpark), suivi, API de prédiction | mars 2027 |
+| C14 – C19 | Application | application Django | mars – avril 2027 |
+
+Les codes C1 à C19 sont les compétences du référentiel RNCP 37827 évaluées par le jury.
 
 **Points à valider avec le formateur :** choix de la cible (6 classes ou binaire), recevabilité de l'API et du big data issus du même producteur, licence de la BDNB open, accès à la base DPE complète depuis Colab.
 
