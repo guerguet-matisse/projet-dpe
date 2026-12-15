@@ -9,6 +9,8 @@ Projet chef-d'œuvre — formation **Développeur·se en intelligence artificiel
 
 Estimer l'étiquette énergie (DPE) d'un logement **avant tout diagnostic**, à partir de données publiques sur le logement, son bâtiment, sa commune et le climat local.
 
+📄 [Slides de présentation (PDF)](docs/presentation-projet-dpe.pdf)
+
 ---
 
 ## Sommaire
@@ -81,6 +83,8 @@ projet-dpe/
 ├── data/
 │   ├── raw/                      # données brutes (non versionnées)
 │   └── processed/                # données transformées (non versionnées)
+├── docs/
+│   └── presentation-projet-dpe.pdf  # slides de présentation
 ├── notebooks/
 │   └── 01_exploration.ipynb      # exploration, jointures, modèle de référence
 ├── sql/
