@@ -1,0 +1,9 @@
+requests
+pandas
+pyarrow
+openpyxl
+python-dotenv
+scrapy
+jupyter
+matplotlib
+scikit-learn
