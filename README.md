@@ -5,7 +5,7 @@
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![Statut](https://img.shields.io/badge/statut-E1%20collecte-blue)
 
-Projet chef-d'œuvre — formation **Développeur·se en intelligence artificielle** (Simplon, RNCP 37827).
+Projet chef-d'œuvre — formation en intelligence artificielle (Simplon, RNCP 37827).
 
 Estimer l'étiquette énergie (DPE) d'un logement **avant tout diagnostic**, à partir de données publiques sur le logement, son bâtiment, sa commune et le climat local.
 
